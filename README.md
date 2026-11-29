@@ -1,32 +1,118 @@
-# React + TypeScript + Vite
+# Warehouse Management System – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive warehouse management application built with React and TypeScript. It provides role-based access to warehouse operations, pallet management, shuttle monitoring, and dashboard analytics.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Authentication:** Login using JWT-based authentication.
+- **Role-based access:** Admin, Auditor, and Technician roles.
+- **Dashboard:** Warehouse occupancy statistics and historical occupancy chart.
+- **Warehouse view:** Interactive 5×5 warehouse grid with location status.
+- **Pallet management:** Load, view, filter, and unload pallets.
+- **Shuttle monitoring:** View shuttle status and battery level.
+- **User management:** Admin can create and manage users and roles.
+- **Automatic updates:** Dashboard and operational data refresh periodically.
+- **Responsive interface:** Built with Material UI.
 
-## React Compiler
+## Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- TypeScript
+- Vite
+- Material UI
+- Axios
+- React Router
+- Recharts
+- Playwright
 
-## Expanding the Oxlint configuration
+## Prerequisites
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+- Node.js
+- npm
+- Running Warehouse Management System backend
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ShubhamMalvi/warehouse-management-ui.git
+cd warehouse-management-ui
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file in the project root:
+
+```env
+VITE_API_BASE_URL=http://127.0.0.1:8000/api
+```
+
+Update the API URL when using a deployed backend.
+
+## Run the Application
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open:
+
+```text
+http://localhost:5173
+```
+
+The backend must also be running for authentication and API-powered features to work.
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm start` | Start server using the configured start script |
+| `npm run build` | Build production frontend |
+| `npm run lint` | Run lint checks |
+| `npm test` | Run Playwright tests |
+| `npm run preview` | Preview production build |
+
+## User Roles
+
+| Role | Permissions |
+|---|---|
+| Admin | Full access, including user administration |
+| Auditor | Read-only access to dashboard, warehouse, pallets, and shuttles |
+| Technician | Pallet loading and unloading operations |
+
+Permissions are enforced by the backend API.
+
+## Testing
+
+Run the frontend tests:
+
+```bash
+npm test
+```
+
+Build the production application:
+
+```bash
+npm run build
+```
+
+## Backend Repository
+
+The Django REST Framework backend is maintained separately:
+
+https://github.com/ShubhamMalvi/warehouse-management-api
+
+## Configuration
+
+The frontend uses the `VITE_API_BASE_URL` environment variable to determine the backend API base URL.
+
+Do not commit `.env` files or private credentials to GitHub.
