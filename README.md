@@ -27,13 +27,13 @@ A responsive warehouse management application built with React and TypeScript. I
 
 ## Live Application
 
-**Frontend:**  
+**Frontend:**
 https://warehouse-management-ui-tau.vercel.app
 
-**Backend API:**  
+**Backend API:**
 https://warehouse-management-api-tttx.onrender.com
 
-**Login Page:**  
+**Login Page:**
 https://warehouse-management-ui-tau.vercel.app/login
 
 ## Prerequisites
