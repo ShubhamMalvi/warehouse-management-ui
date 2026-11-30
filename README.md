@@ -25,6 +25,17 @@ A responsive warehouse management application built with React and TypeScript. I
 - Recharts
 - Playwright
 
+## Live Application
+
+**Frontend:**  
+https://warehouse-management-ui-tau.vercel.app
+
+**Backend API:**  
+https://warehouse-management-api-tttx.onrender.com
+
+**Login Page:**  
+https://warehouse-management-ui-tau.vercel.app/login
+
 ## Prerequisites
 
 - Node.js
@@ -52,7 +63,7 @@ Create a `.env` file in the project root:
 VITE_API_BASE_URL=http://127.0.0.1:8000/api
 ```
 
-Update the API URL when using a deployed backend.
+For the deployed application, the Vercel production environment uses the deployed backend API URL.
 
 ## Run the Application
 
@@ -87,7 +98,7 @@ The backend must also be running for authentication and API-powered features to 
 |---|---|
 | Admin | Full access, including user administration |
 | Auditor | Read-only access to dashboard, warehouse, pallets, and shuttles |
-| Technician | Pallet loading and unloading operations |
+| Technician | Operational access, including pallet loading and unloading |
 
 Permissions are enforced by the backend API.
 
